@@ -1,0 +1,1 @@
+export default function SectionHeading({eyebrow,title,accent,copy,center=true}){return <div className={`section-heading ${center?"center":""}`}><span className="eyebrow">{eyebrow}</span><h2>{title} <em>{accent}</em></h2>{copy&&<p>{copy}</p>}</div>}

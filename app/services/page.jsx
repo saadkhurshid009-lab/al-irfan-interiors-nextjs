@@ -1,0 +1,5 @@
+import SectionHeading from "@/components/SectionHeading";
+import ServiceCard from "@/components/ServiceCard";
+import { services } from "@/data/site";
+export const metadata={title:"Our services",description:"Explore wallpapers, wall paneling, wall pictures, window blinds, wooden flooring and artificial grass."};
+export default function Services(){return <main id="main"><section className="page-hero"><div className="wrap"><span className="eyebrow eyebrow-light">WHAT WE OFFER</span><h1>Our interior <em>solutions.</em></h1><p>Discover beautiful furnishing solutions designed to bring elegance, comfort and personality to your spaces.</p></div></section><section className="section wrap"><SectionHeading eyebrow="EXPLORE OUR COLLECTION" title="Everything your" accent="space needs." copy="Explore our six main service categories. Select any category to discover more designs and available styles."/><div className="services-grid">{services.map(s=><ServiceCard key={s.slug} service={s}/>)}</div></section></main>}
