@@ -1,4 +1,4 @@
-# Al Irfan Interiors — Next.js
+# Al Irfan Interiors — Next.jss
 
 A responsive Next.js App Router website for Al Irfan Interiors, rebuilt from the supplied static HTML/CSS/JS project and refined with a more premium, client-focused visual system.
 
